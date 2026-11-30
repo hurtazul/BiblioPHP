@@ -5,5 +5,26 @@
         "socioId": 1,
         "fechaPrestamo": "30-11-2026",
         "fechaDevolucion": "30-11-2026"
+    },
+    {
+        "id": 2,
+        "libroId": 2,
+        "socioId": 1,
+        "fechaPrestamo": "30-11-2026",
+        "fechaDevolucion": null
+    },
+    {
+        "id": 3,
+        "libroId": 3,
+        "socioId": 1,
+        "fechaPrestamo": "30-11-2026",
+        "fechaDevolucion": null
+    },
+    {
+        "id": 4,
+        "libroId": 4,
+        "socioId": 1,
+        "fechaPrestamo": "30-11-2026",
+        "fechaDevolucion": null
     }
 ]

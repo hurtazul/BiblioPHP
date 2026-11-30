@@ -34,12 +34,13 @@
 
 <h2>Socios (<?= count($socios) ?>)</h2>
 <table>
-    <tr><th>Id</th><th>Nombre</th><th>Email</th><th></th></tr>
+    <tr><th>Id</th><th>Nombre</th><th>Email</th><th>Préstamos activos</th><th></th></tr>
     <?php foreach ($socios as $socio): ?>
         <tr>
             <td><?= $socio->getId() ?></td>
             <td><?= $socio->getNombre() ?></td>
             <td><?= $socio->getEmail() ?></td>
+            <td><?=  $biblioteca->contarPrestamosActivos($socio->getId()) ?> / <?= Biblioteca::MAX_PRESTAMOS ?></td>
             <td>
                 <form method="post">
                     <input type="hidden" name="accion" value="eliminar">

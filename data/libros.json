@@ -4,7 +4,27 @@
         "titulo": "Cien años de Soledad",
         "autor": "Gabriel García Márquez",
         "anio": 1967,
+        "disponible": false
+    },
+    {
+        "id": 3,
+        "titulo": "El Quijote",
+        "autor": "Miguel de Cervantes",
+        "anio": 1560,
+        "disponible": false
+    },
+    {
+        "id": 4,
+        "titulo": "La sombre del viento",
+        "autor": "Carlos Ruiz Zafón",
+        "anio": 2010,
+        "disponible": false
+    },
+    {
+        "id": 5,
+        "titulo": "La Celestina",
+        "autor": "Fernando de Rojas",
+        "anio": 1652,
         "disponible": true
     }
-
 ]

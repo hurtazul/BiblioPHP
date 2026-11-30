@@ -10,4 +10,7 @@
 
     // Se lanza cuando se intenta prestar un libro que ya está prestado
     class NoDisponibleExeception extends BibliotecaException {}
+
+    // Mejora 2: se lanza cuando un socio ya tiene el máximo de préstamos activos
+    class LimitePrestamosException extends BibliotecaException {}
 ?>
