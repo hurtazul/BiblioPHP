@@ -25,6 +25,6 @@
         "titulo": "La Celestina",
         "autor": "Fernando de Rojas",
         "anio": 1652,
-        "disponible": true
+        "disponible": false
     }
 ]

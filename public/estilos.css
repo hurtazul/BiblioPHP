@@ -7,3 +7,5 @@ form.alta { display: grid; gap: .5rem; max-width: 400px; margin: 1rem 0; }
 .error { background: #fde8e8; padding: .5rem; }
 .disponible { color: green; }
 .prestado { color: #b00; }
+/* Mejora 3: préstamos vencidos */
+tr.vencido td { background: #fde8e8; color: #b00; }

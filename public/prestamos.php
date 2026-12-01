@@ -46,13 +46,19 @@
 
 <h2>Préstamos activos (<?= count($activos) ?>)</h2>
 <table>
-    <tr><th>Id</th><th>Lbro</th><th>Socio</th><th>Fecha</th><th></th></tr>
+    <tr><th>Id</th><th>Lbro</th><th>Socio</th><th>Fecha</th><th>Fecha límite</th><th></th></tr>
     <?php foreach ($activos as $prestamo): ?>
-        <tr>
+        <tr class="<?= $prestamo->estaVencido() ? 'vencido' : ''?>">
             <td><?= $prestamo->getId() ?></td>
             <td><?= e($repoLibros->buscar($prestamo->getLibroId())->getTitulo()) ?></td>
             <td><?= e($repoSocios->buscar($prestamo->getSocioId())->getNombre()) ?></td>
             <td><?= e($prestamo->getFechaPrestamo()) ?></td>
+            <td>
+                <?= e($prestamo->getFechaLimite()->format('d-m-Y')) ?>
+                <?php if ($prestamo->estaVencido()): ?>
+                    <strong>VENCIDO</strong>
+                <?php endif; ?>
+            </td>
             <td>
                 <form method="post">
                     <input type="hidden" name="accion" value="devolver">

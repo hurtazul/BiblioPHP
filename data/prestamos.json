@@ -26,5 +26,12 @@
         "socioId": 1,
         "fechaPrestamo": "30-11-2026",
         "fechaDevolucion": null
+    },
+    {
+        "id": 5,
+        "libroId": 5,
+        "socioId": 2,
+        "fechaPrestamo": "30-11-2026",
+        "fechaDevolucion": null
     }
 ]
